@@ -269,6 +269,13 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Images\" />
+    <Resource Include="Images\picture.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Картинки товаров лежат в папке рядом с exe (file:// URI), копируем туда placeholder -->
+    <Content Include="Images\picture.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <ItemGroup>
     <Content Include="AppData\Model1.Context.tt">

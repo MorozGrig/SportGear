@@ -26,10 +26,40 @@ namespace SportGear.AppData
         public decimal FinalPrice =>
             Price - (Price * (DiscountPercent ?? 0) / 100m);
 
-        public string DisplayPath =>
-            string.IsNullOrEmpty(ImagePath)
-                ? "/Images/picture.png"
-                : $"/Images/{ImagePath}";
+        // WPF не может найти картинку по относительному URI "/Images/..." —
+        // такой путь ищет ресурс, встроенный в сборку (а папка Images в csproj
+        // помечена просто как Folder, ресурсы из него не генерируются).
+        // Поэтому возвращаем file:// URI на реальную папку Images рядом с exe.
+        public static readonly string ImagesFolder =
+            System.IO.Path.Combine(
+                AppDomain.CurrentDomain.BaseDirectory, "Images");
+
+        private string ImageFileUri(string fileName)
+        {
+            try
+            {
+                var full = System.IO.Path.Combine(ImagesFolder, fileName);
+                if (System.IO.File.Exists(full))
+                    return new Uri(full).AbsoluteUri; // file:///...
+            }
+            catch { }
+            return null;
+        }
+
+        public string DisplayPath
+        {
+            get
+            {
+                var uri = string.IsNullOrEmpty(ImagePath)
+                    ? null : ImageFileUri(ImagePath);
+                if (uri != null) return uri;
+
+                // Запасной вариант: placeholder как Resource в сборке
+                // (в csproj добавлен <Resource Include="Images\picture.png"/>),
+                // либо заглушка, если и его нет.
+                return ImageFileUri("picture.png") ?? "pack://application:,,,/Images/picture.png";
+            }
+        }
 
         public string BrandName => Brands?.BrandName ?? "";
         public string CategoryName => Categories?.CategoryName ?? "";

@@ -49,7 +49,7 @@ namespace SportGear.Pages
                 try
                 {
                     var imgPath = System.IO.Path.Combine(
-                        AppDomain.CurrentDomain.BaseDirectory, "Images",
+                        AppData.AppConnect.ImagesFolder,
                         p.ImagePath ?? "");
                     if (!string.IsNullOrEmpty(p.ImagePath) &&
                         System.IO.File.Exists(imgPath))
@@ -206,8 +206,7 @@ namespace SportGear.Pages
                     bmp.Freeze();
                 }
 
-                var imagesDir = System.IO.Path.Combine(
-                    AppDomain.CurrentDomain.BaseDirectory, "Images");
+                var imagesDir = AppData.AppConnect.ImagesFolder;
                 System.IO.Directory.CreateDirectory(imagesDir);
 
                 var ext = System.IO.Path.GetExtension(dlg.FileName).ToLowerInvariant();
