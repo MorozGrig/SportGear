@@ -42,7 +42,7 @@ namespace SportGear.Pages
                 txtFullName.Focus();
                 return;
             }
-            if (!Validation.IsFullName(fullName))
+            if (!AppData.Validation.IsFullName(fullName))
             {
                 MessageBox.Show(
                     "ФИО должно содержать только буквы (кириллица/латиница), " +
@@ -59,7 +59,7 @@ namespace SportGear.Pages
                 txtEmail.Focus();
                 return;
             }
-            if (!Validation.IsEmail(email))
+            if (!AppData.Validation.IsEmail(email))
             {
                 MessageBox.Show(
                     "Некорректный e-mail. Пример: user@example.com",
@@ -75,7 +75,7 @@ namespace SportGear.Pages
                 txtPhone.Focus();
                 return;
             }
-            if (!Validation.IsPhone(phone))
+            if (!AppData.Validation.IsPhone(phone))
             {
                 MessageBox.Show(
                     "Некорректный номер телефона. Допускается 10–15 цифр, " +
