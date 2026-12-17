@@ -109,7 +109,7 @@ namespace SportGear.Pages
                 return;
             }
 
-            if (!Validation.TryDecimal(txtPrice.Text, out var price, 0.01m, 10_000_000m))
+            if (!AppData.Validation.TryDecimal(txtPrice.Text, out var price, 0.01m, 10_000_000m))
             {
                 MessageBox.Show("Некорректная цена. Укажите число больше 0",
                     "Ошибка ввода", MessageBoxButton.OK, MessageBoxImage.Warning);
@@ -120,7 +120,7 @@ namespace SportGear.Pages
             decimal? oldPrice = null;
             if (!string.IsNullOrWhiteSpace(txtOldPrice.Text))
             {
-                if (!Validation.TryDecimal(txtOldPrice.Text, out var op, 0.01m, 10_000_000m))
+                if (!AppData.Validation.TryDecimal(txtOldPrice.Text, out var op, 0.01m, 10_000_000m))
                 {
                     MessageBox.Show("Некорректная старая цена",
                         "Ошибка ввода", MessageBoxButton.OK, MessageBoxImage.Warning);
@@ -140,7 +140,7 @@ namespace SportGear.Pages
             decimal? discount = null;
             if (!string.IsNullOrWhiteSpace(txtDiscount.Text))
             {
-                if (!Validation.TryDecimal(txtDiscount.Text, out var d, 0m, 95m))
+                if (!AppData.Validation.TryDecimal(txtDiscount.Text, out var d, 0m, 95m))
                 {
                     MessageBox.Show("Скидка должна быть от 0 до 95 %",
                         "Ошибка ввода", MessageBoxButton.OK, MessageBoxImage.Warning);

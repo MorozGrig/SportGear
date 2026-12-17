@@ -268,12 +268,14 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Images\" />
     <Resource Include="Images\picture.png" />
   </ItemGroup>
   <ItemGroup>
-    <!-- Картинки товаров лежат в папке рядом с exe (file:// URI), копируем туда placeholder -->
+    <!-- Картинки товаров лежат в папке рядом с exe (file:// URI), копируем туда placeholder и демо-картинки -->
     <Content Include="Images\picture.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\55.jpg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
   </ItemGroup>
@@ -288,6 +290,7 @@
       <DependentUpon>Model1.edmx</DependentUpon>
       <LastGenOutput>Model1.cs</LastGenOutput>
     </Content>
+    <Resource Include="Images\55.jpg" />
   </ItemGroup>
   <ItemGroup>
     <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />

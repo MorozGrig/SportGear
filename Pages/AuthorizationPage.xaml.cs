@@ -40,7 +40,7 @@ namespace SportGear.Pages
                 txtEmail.Focus();
                 return;
             }
-            if (!Validation.IsEmail(email))
+            if (!AppData.Validation.IsEmail(email))
             {
                 MessageBox.Show("Некорректный формат e-mail", "Ошибка ввода",
                     MessageBoxButton.OK, MessageBoxImage.Warning);
