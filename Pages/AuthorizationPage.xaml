@@ -11,8 +11,8 @@
 
     <Grid>
         <TextBlock FontSize="35" HorizontalAlignment="Center" Margin="0,30,0,0" TextWrapping="Wrap" Text="Вход в SportGear" VerticalAlignment="Top"/>
-        <TextBox Name="txtEmail" HorizontalAlignment="Center" Margin="0,207,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="300"/>
-        <PasswordBox Name="pbPassword" HorizontalAlignment="Center" Margin="0,268,0,0" VerticalAlignment="Top" Width="300"/>
+        <TextBox Name="txtEmail" HorizontalAlignment="Center" Margin="0,207,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="300" MaxLength="150"/>
+        <PasswordBox Name="pbPassword" HorizontalAlignment="Center" Margin="0,268,0,0" VerticalAlignment="Top" Width="300" MaxLength="50"/>
         <Button Background="Azure" Name="btnLogin" Content="Войти" HorizontalAlignment="Center" Margin="0,342,0,0" VerticalAlignment="Top" Width="204" Click="btnLogin_Click"/>
         <Button Background="Azure" Name="btnRegister" Content="Регистрация" HorizontalAlignment="Center" Margin="0,373,0,0" VerticalAlignment="Top" Width="204" Click="btnRegister_Click"/>
         <Button Background="Azure" Name="btnGuest" Content="Гость" HorizontalAlignment="Center" Margin="0,404,0,0" VerticalAlignment="Top" Width="204" Click="btnGuest_Click"/>

@@ -33,7 +33,8 @@
                       DisplayMemberPath="ColorName"/>
             <TextBlock Text="Количество:"/>
             <TextBox x:Name="tbQty" Width="80" Text="1"
-                     HorizontalAlignment="Left" Margin="0,4,0,15"/>
+                     HorizontalAlignment="Left" Margin="0,4,0,15"
+                     MaxLength="2"/>
 
             <StackPanel Orientation="Horizontal">
                 <Button Content="В корзину" Width="150" Height="35"

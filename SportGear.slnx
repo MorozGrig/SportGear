@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="../SportGear.Test/SportGear.Test.csproj" />
-  <Project Path="SportGear.csproj" />
+  <Project Path="../SportGear.Test/SportGear.Test.csproj" Id="443e62d6-afbb-4ffa-9b17-6d1ed5655954" />
+  <Project Path="SportGear.csproj" Id="78bba562-0fcd-451f-9e7b-56a5e4591879" />
 </Solution>

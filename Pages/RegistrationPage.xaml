@@ -12,10 +12,10 @@
     <Grid>
         <Button Background="Azure" Name="btnRegister" Content="Зарегистрироватся" HorizontalAlignment="Center" Margin="0,345,0,0" VerticalAlignment="Top" Width="260" Click="btnRegister_Click"/>
         <Button Background="Azure" Name="btnBack" Content="Назад" HorizontalAlignment="Center" Margin="0,386,0,0" VerticalAlignment="Top" Width="109" Click="btnBack_Click"/>
-        <PasswordBox Name="pbPassword" HorizontalAlignment="Center" Margin="0,233,0,0" VerticalAlignment="Top" Width="260"/>
-        <TextBox Name="txtEmail" HorizontalAlignment="Center" Margin="0,147,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="260"/>
-        <TextBox Name="txtFullName" HorizontalAlignment="Center" Margin="0,102,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="260"/>
-        <TextBox Name="txtPhone" HorizontalAlignment="Center" Margin="0,191,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="260"/>
+        <PasswordBox Name="pbPassword" HorizontalAlignment="Center" Margin="0,233,0,0" VerticalAlignment="Top" Width="260" MaxLength="50"/>
+        <TextBox Name="txtEmail" HorizontalAlignment="Center" Margin="0,147,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="260" MaxLength="50"/>
+        <TextBox Name="txtFullName" HorizontalAlignment="Center" Margin="0,102,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="260" MaxLength="150"/>
+        <TextBox Name="txtPhone" HorizontalAlignment="Center" Margin="0,191,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="260" MaxLength="20"/>
         <TextBlock HorizontalAlignment="Left" Margin="270,81,0,0" TextWrapping="Wrap" Text="Напишите ваше имя" VerticalAlignment="Top"/>
         <TextBlock HorizontalAlignment="Left" Margin="270,126,0,0" TextWrapping="Wrap" Text="Напишите email" VerticalAlignment="Top"/>
         <TextBlock HorizontalAlignment="Left" Margin="270,170,0,0" TextWrapping="Wrap" Text="Напишите номер телефона" VerticalAlignment="Top"/>
